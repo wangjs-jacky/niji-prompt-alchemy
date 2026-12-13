@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-cat-stage/
+dist-pairs-stage/
+qa/
+page-analysis.md
+public/catpacks-niji8.zip
+.DS_Store
+*.local
+.env
+.env.*
